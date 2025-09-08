@@ -1,0 +1,527 @@
+,brand,model,year,fuelEfficiency,name
+0,mazda,6,2014,29,mazda6
+1,mazda,6,2014,30,mazda6
+2,mazda,cx-5 2wd,2014,27,mazdacx52wd
+3,mazda,cx-5 2wd,2014,29,mazdacx52wd
+4,mazda,cx-5 2wd,2014,28,mazdacx52wd
+5,mazda,cx-5 4wd,2014,26,mazdacx54wd
+6,mazda,cx-5 4wd,2014,27,mazdacx54wd
+7,ford,mustang,2014,22,fordmustang
+8,ford,mustang,2014,23,fordmustang
+9,ford,mustang,2014,18,fordmustang
+10,ford,mustang,2014,20,fordmustang
+11,subaru,forester awd,2014,24,subaruforesterawd
+12,subaru,forester awd,2014,27,subaruforesterawd
+13,subaru,forester awd,2014,25,subaruforesterawd
+14,ford,mustang convertible,2014,23,fordmustangconvertible
+15,ford,mustang,2014,19,fordmustang
+16,nissan,gt-r,2014,19,nissangtr
+17,audi,a8 l,2014,28,audia8l
+18,kia,sorento 2wd,2014,22,kiasorento2wd
+19,kia,sorento 2wd,2014,21,kiasorento2wd
+21,kia,sorento 4wd,2014,21,kiasorento4wd
+22,kia,sorento 4wd,2014,20,kiasorento4wd
+23,nissan,murano crosscabriolet,2014,19,nissanmuranocrosscabriolet
+24,audi,r8 spyder,2014,16,audir8spyder
+25,audi,r8,2014,16,audir8
+26,audi,r8 spyder,2014,17,audir8spyder
+27,audi,r8,2014,17,audir8
+28,audi,r8 spyder,2014,14,audir8spyder
+29,audi,r8,2014,14,audir8
+32,aston martin,db9,2014,15,astonmartindb9
+33,aston martin,vanquish,2014,15,astonmartinvanquish
+34,aston martin,rapide s,2014,15,astonmartinrapides
+35,roush performance,stage 3 mustang,2014,17,roushperformancestage3mustang
+36,jeep,compass fwd,2014,24,jeepcompassfwd
+37,jeep,patriot fwd,2014,24,jeeppatriotfwd
+40,jeep,patriot fwd,2014,25,jeeppatriotfwd
+41,jeep,compass fwd,2014,25,jeepcompassfwd
+43,jeep,compass 4wd,2014,23,jeepcompass4wd
+44,jeep,patriot 4wd,2014,23,jeeppatriot4wd
+45,jeep,compass 4wd,2014,25,jeepcompass4wd
+46,jeep,patriot 4wd,2014,25,jeeppatriot4wd
+47,jeep,grand cherokee srt8,2014,15,jeepgrandcherokeesrt8
+48,porsche,cayenne turbo,2014,17,porschecayenneturbo
+50,nissan,gt-r,2015,19,nissangtr
+51,volvo,s60 awd,2015,23,volvos60awd
+52,mazda,6,2015,30,mazda6
+53,mazda,6,2015,32,mazda6
+54,mazda,6,2015,29,mazda6
+55,kia,k900,2015,21,kiak900
+56,kia,k900,2015,18,kiak900
+57,kia,sorento fwd,2015,21,kiasorentofwd
+58,mazda,cx-5 2wd,2015,28,mazdacx52wd
+59,mazda,cx-5 2wd,2015,29,mazdacx52wd
+60,mazda,cx-5 2wd,2015,27,mazdacx52wd
+61,kia,sorento awd,2015,21,kiasorentoawd
+62,kia,sorento awd,2015,20,kiasorentoawd
+63,mazda,cx-5 4wd,2015,27,mazdacx54wd
+64,mazda,cx-5 4wd,2015,26,mazdacx54wd
+65,volvo,xc60 awd,2015,20,volvoxc60awd
+66,volvo,xc70 awd,2015,20,volvoxc70awd
+67,audi,tt roadster quattro,2015,26,audittroadsterquattro
+68,audi,tt coupe quattro,2015,26,audittcoupequattro
+69,subaru,wrx,2015,24,subaruwrx
+70,subaru,wrx,2015,19,subaruwrx
+71,volvo,s60 awd,2015,22,volvos60awd
+72,volvo,s80 awd,2015,22,volvos80awd
+73,volvo,v60 awd,2015,23,volvov60awd
+74,volvo,v60 awd,2015,22,volvov60awd
+75,chevrolet,silverado c15 2wd,2015,19,chevroletsilveradoc152wd
+76,gmc,sierra c15 2wd,2015,19,gmcsierrac152wd
+77,chevrolet,silverado k15 4wd,2015,18,chevroletsilveradok154wd
+78,gmc,sierra k15 4wd,2015,18,gmcsierrak154wd
+79,kia,sorento fwd,2015,23,kiasorentofwd
+80,cadillac,escalade 2wd,2015,17,cadillacescalade2wd
+81,cadillac,escalade esv 2wd,2015,17,cadillacescaladeesv2wd
+82,chevrolet,tahoe c1500 2wd,2015,18,chevrolettahoec15002wd
+83,chevrolet,suburban c1500 2wd,2015,18,chevroletsuburbanc15002wd
+84,gmc,yukon c1500 2wd,2015,17,gmcyukonc15002wd
+85,gmc,yukon c1500 xl 2wd,2015,17,gmcyukonc1500xl2wd
+86,gmc,yukon c1500 2wd,2015,18,gmcyukonc15002wd
+87,gmc,yukon c1500 xl 2wd,2015,18,gmcyukonc1500xl2wd
+88,cadillac,escalade 4wd,2015,16,cadillacescalade4wd
+89,cadillac,escalade esv 4wd,2015,16,cadillacescaladeesv4wd
+90,chevrolet,tahoe k1500 4wd,2015,18,chevrolettahoek15004wd
+91,chevrolet,suburban k1500 4wd,2015,18,chevroletsuburbank15004wd
+92,gmc,yukon k1500 xl 4wd,2015,16,gmcyukonk1500xl4wd
+93,gmc,yukon k1500 4wd,2015,16,gmcyukonk15004wd
+94,gmc,yukon k1500 xl 4wd,2015,18,gmcyukonk1500xl4wd
+95,gmc,yukon k1500 4wd,2015,18,gmcyukonk15004wd
+96,jaguar,f-type v8 s convertible,2015,18,jaguarftypev8sconvertible
+97,jaguar,f-type r coupe,2015,18,jaguarftypercoupe
+98,jaguar,f-type convertible,2015,23,jaguarftypeconvertible
+99,jaguar,f-type coupe,2015,23,jaguarftypecoupe
+100,mazda,6,2016,30,mazda6
+101,mazda,6,2016,32,mazda6
+102,mazda,6,2016,29,mazda6
+103,kia,sorento fe awd,2016,21,kiasorentofeawd
+104,kia,sorento fwd,2016,23,kiasorentofwd
+105,kia,sorento fwd,2016,24,kiasorentofwd
+106,kia,sorento fwd,2016,20,kiasorentofwd
+107,mazda,cx-5 2wd,2016,29,mazdacx52wd
+109,kia,sorento awd,2016,21,kiasorentoawd
+110,kia,sorento awd,2016,22,kiasorentoawd
+111,kia,sorento awd,2016,19,kiasorentoawd
+112,mazda,cx-5 4wd,2016,26,mazdacx54wd
+113,audi,a7 quattro,2016,24,audia7quattro
+114,audi,a6 quattro,2016,24,audia6quattro
+115,honda,hr-v 2wd,2016,28,hondahrv2wd
+116,honda,hr-v 2wd,2016,31,hondahrv2wd
+118,honda,hr-v 4wd,2016,29,hondahrv4wd
+120,jaguar,f-type coupe,2016,22,jaguarftypecoupe
+121,jaguar,f-type convertible,2016,22,jaguarftypeconvertible
+122,jaguar,f-type s coupe,2016,22,jaguarftypescoupe
+123,jaguar,f-type s convertible,2016,22,jaguarftypesconvertible
+124,bentley,mulsanne,2016,14,bentleymulsanne
+125,hyundai,veloster,2016,31,hyundaiveloster
+126,hyundai,veloster,2016,30,hyundaiveloster
+127,hyundai,elantra gt,2016,27,hyundaielantragt
+128,mitsubishi,i-miev,2016,112,mitsubishiimiev
+129,jaguar,f-type s awd coupe,2016,21,jaguarftypesawdcoupe
+130,jaguar,f-type s awd convertible,2016,21,jaguarftypesawdconvertible
+131,acura,ilx,2016,29,acurailx
+133,jaguar,f-type r convertible,2016,18,jaguarftyperconvertible
+134,jaguar,f-type r awd coupe,2016,18,jaguarftyperawdcoupe
+135,jaguar,f-type r awd convertible,2016,18,jaguarftyperawdconvertible
+136,jaguar,xj,2016,18,jaguarxj
+137,jaguar,xjl,2016,18,jaguarxjl
+138,acura,rlx,2016,23,acurarlx
+139,acura,rlx hybrid,2016,30,acurarlxhybrid
+140,nissan,gt-r,2016,19,nissangtr
+141,hyundai,veloster,2016,29,hyundaiveloster
+142,hyundai,veloster,2016,28,hyundaiveloster
+143,audi,a6 quattro,2016,30,audia6quattro
+144,hyundai,equus,2016,18,hyundaiequus
+145,kia,sedona,2016,20,kiasedona
+146,kia,sedona sx,2016,21,kiasedonasx
+147,kia,sedona sxl,2016,19,kiasedonasxl
+148,porsche,cayenne,2016,20,porschecayenne
+149,bmw,z4 sdrive28i,2016,26,bmwz4sdrive28i
+150,hyundai,santa fe sport fwd,2017,23,hyundaisantafesportfwd
+151,hyundai,santa fe sport ultimate fwd,2017,23,hyundaisantafesportultimatefwd
+152,hyundai,santa fe sport awd,2017,22,hyundaisantafesportawd
+153,hyundai,santa fe sport ultimate awd,2017,21,hyundaisantafesportultimateawd
+154,audi,q7,2017,21,audiq7
+155,hyundai,elantra se,2017,33,hyundaielantrase
+156,hyundai,elantra,2017,32,hyundaielantra
+157,hyundai,elantra,2017,29,hyundaielantra
+158,hyundai,santa fe fwd,2017,21,hyundaisantafefwd
+159,hyundai,santa fe ultimate fwd,2017,20,hyundaisantafeultimatefwd
+160,hyundai,santa fe awd,2017,20,hyundaisantafeawd
+161,hyundai,santa fe ultimate awd,2017,19,hyundaisantafeultimateawd
+162,hyundai,santa fe sport fwd,2017,24,hyundaisantafesportfwd
+164,kia,sportage fwd,2017,25,kiasportagefwd
+165,kia,sportage fe fwd,2017,26,kiasportagefefwd
+166,kia,sportage fwd,2017,23,kiasportagefwd
+167,kia,sportage awd,2017,23,kiasportageawd
+168,kia,sportage fe awd,2017,22,kiasportagefeawd
+169,kia,sportage awd,2017,21,kiasportageawd
+170,cadillac,xt5,2017,22,cadillacxt5
+171,cadillac,xt5 awd,2017,21,cadillacxt5awd
+172,mitsubishi,mirage,2017,36,mitsubishimirage
+173,mitsubishi,mirage,2017,39,mitsubishimirage
+174,chrysler,pacifica,2017,22,chryslerpacifica
+175,mitsubishi,i-miev,2017,112,mitsubishiimiev
+176,audi,r8,2017,17,audir8
+177,audi,r8 spyder,2017,17,audir8spyder
+178,audi,a4 quattro,2017,27,audia4quattro
+179,audi,a4,2017,28,audia4
+180,subaru,wrx,2017,23,subaruwrx
+181,subaru,wrx,2017,21,subaruwrx
+182,subaru,wrx,2017,19,subaruwrx
+183,bmw,740i xdrive,2017,22,bmw740ixdrive
+184,acura,rdx fwd,2017,23,acurardxfwd
+185,acura,rdx awd,2017,22,acurardxawd
+186,chevrolet,volt,2017,42,chevroletvolt
+187,jaguar,f-type r awd coupe,2017,18,jaguarftyperawdcoupe
+188,jaguar,f-type r awd convertible,2017,18,jaguarftyperawdconvertible
+189,jaguar,f-type coupe,2017,23,jaguarftypecoupe
+190,jaguar,f-type convertible,2017,23,jaguarftypeconvertible
+191,jaguar,f-type s coupe,2017,22,jaguarftypescoupe
+192,jaguar,f-type s convertible,2017,22,jaguarftypesconvertible
+193,jaguar,f-type s awd coupe,2017,21,jaguarftypesawdcoupe
+194,jaguar,f-type s awd convertible,2017,21,jaguarftypesawdconvertible
+195,jaguar,f-type coupe,2017,19,jaguarftypecoupe
+196,jaguar,f-type convertible,2017,19,jaguarftypeconvertible
+197,jaguar,f-type s coupe,2017,18,jaguarftypescoupe
+198,jaguar,f-type s convertible,2017,18,jaguarftypesconvertible
+199,mini,john cooper works convertible,2017,25,minijohncooperworksconvertible
+200,chevrolet,equinox fwd,2018,28,chevroletequinoxfwd
+201,chevrolet,equinox awd,2018,26,chevroletequinoxawd
+202,audi,a5 cabriolet quattro,2018,27,audia5cabrioletquattro
+203,audi,a5 quattro,2018,27,audia5quattro
+204,audi,a4 quattro,2018,27,audia4quattro
+206,subaru,wrx,2018,23,subaruwrx
+207,subaru,wrx,2018,21,subaruwrx
+208,audi,a5 sportback quattro,2018,27,audia5sportbackquattro
+209,genesis,g80 awd,2018,20,genesisg80awd
+210,genesis,g80 rwd,2018,22,genesisg80rwd
+211,audi,q5,2018,25,audiq5
+213,audi,s5,2018,24,audis5
+214,audi,s5 cabriolet,2018,23,audis5cabriolet
+215,audi,s4,2018,24,audis4
+216,audi,s5 sportback,2018,24,audis5sportback
+218,genesis,g80 rwd,2018,20,genesisg80rwd
+219,audi,sq5,2018,21,audisq5
+220,bentley,bentayga,2018,15,bentleybentayga
+221,bmw,430i convertible,2018,27,bmw430iconvertible
+222,bmw,430i xdrive convertible,2018,26,bmw430ixdriveconvertible
+223,bmw,440i convertible,2018,24,bmw440iconvertible
+224,bmw,440i xdrive convertible,2018,23,bmw440ixdriveconvertible
+225,bmw,m4 convertible,2018,20,bmwm4convertible
+226,bmw,m4 convertible,2018,19,bmwm4convertible
+227,bmw,640i convertible,2018,23,bmw640iconvertible
+228,bmw,640i xdrive convertible,2018,22,bmw640ixdriveconvertible
+229,bmw,650i convertible,2018,20,bmw650iconvertible
+230,bmw,650i xdrive convertible,2018,19,bmw650ixdriveconvertible
+231,bmw,m6 convertible,2018,17,bmwm6convertible
+232,bmw,m6 convertible,2018,16,bmwm6convertible
+233,bmw,430i coupe,2018,27,bmw430icoupe
+234,bmw,430i coupe,2018,25,bmw430icoupe
+235,bmw,430i xdrive coupe,2018,27,bmw430ixdrivecoupe
+236,bmw,430i gran coupe,2018,27,bmw430igrancoupe
+237,bmw,430i xdrive gran coupe,2018,27,bmw430ixdrivegrancoupe
+238,bmw,440i coupe,2018,25,bmw440icoupe
+239,bmw,440i xdrive coupe,2018,25,bmw440ixdrivecoupe
+240,bmw,440i xdrive coupe,2018,23,bmw440ixdrivecoupe
+241,bmw,440i gran coupe,2018,25,bmw440igrancoupe
+242,bmw,440i xdrive gran coupe,2018,25,bmw440ixdrivegrancoupe
+243,bmw,m4 coupe,2018,20,bmwm4coupe
+245,bmw,640i gran coupe,2018,23,bmw640igrancoupe
+246,bmw,640i xdrive gran coupe,2018,22,bmw640ixdrivegrancoupe
+247,bmw,650i gran coupe,2018,20,bmw650igrancoupe
+248,bmw,650i xdrive gran coupe,2018,19,bmw650ixdrivegrancoupe
+249,bmw,alpina b6 xdrive gran coupe,2018,19,bmwalpinab6xdrivegrancoupe
+250,jeep,cherokee fwd,2019,23,jeepcherokeefwd
+251,jeep,cherokee 4wd,2019,22,jeepcherokee4wd
+252,jeep,cherokee 4wd active drive ii,2019,21,jeepcherokee4wdactivedriveii
+253,jeep,cherokee trailhawk 4wd,2019,21,jeepcherokeetrailhawk4wd
+254,chevrolet,corvette,2019,19,chevroletcorvette
+255,chevrolet,corvette,2019,18,chevroletcorvette
+256,chevrolet,corvette z06,2019,17,chevroletcorvettez06
+257,volkswagen,jetta,2019,34,volkswagenjetta
+259,kia,sorento fwd,2019,25,kiasorentofwd
+260,infiniti,qx50,2019,27,infinitiqx50
+261,kia,sorento fwd,2019,22,kiasorentofwd
+262,infiniti,qx50 awd,2019,26,infinitiqx50awd
+263,kia,sorento awd,2019,23,kiasorentoawd
+264,kia,sorento awd,2019,21,kiasorentoawd
+266,kia,sedona,2019,21,kiasedona
+267,jeep,cherokee fwd,2019,26,jeepcherokeefwd
+268,jeep,cherokee fwd,2019,25,jeepcherokeefwd
+269,jeep,cherokee 4wd,2019,24,jeepcherokee4wd
+271,jeep,cherokee trailhawk 4wd,2019,22,jeepcherokeetrailhawk4wd
+272,jeep,cherokee 4wd active drive ii,2019,23,jeepcherokee4wdactivedriveii
+273,genesis,g70 awd,2019,20,genesisg70awd
+274,genesis,g70 rwd,2019,20,genesisg70rwd
+275,genesis,g70 awd,2019,23,genesisg70awd
+276,genesis,g70 rwd,2019,25,genesisg70rwd
+277,genesis,g70 rwd,2019,22,genesisg70rwd
+278,buick,envision awd,2019,22,buickenvisionawd
+279,honda,ridgeline fwd,2019,22,hondaridgelinefwd
+280,honda,ridgeline awd,2019,21,hondaridgelineawd
+281,volvo,xc40 awd,2019,26,volvoxc40awd
+282,hyundai,veloster,2019,30,hyundaiveloster
+283,hyundai,veloster,2019,28,hyundaiveloster
+285,hyundai,veloster,2019,29,hyundaiveloster
+286,ram,1500 2wd,2019,17,ram15002wd
+287,ram,1500 4wd,2019,17,ram15004wd
+288,buick,envision fwd,2019,25,buickenvisionfwd
+289,buick,envision awd,2019,24,buickenvisionawd
+290,acura,tlx fwd a-spec,2019,26,acuratlxfwdaspec
+291,acura,tlx fwd a-spec,2019,23,acuratlxfwdaspec
+292,acura,tlx awd,2019,23,acuratlxawd
+293,acura,tlx awd a-spec,2019,23,acuratlxawdaspec
+294,chevrolet,corvette zr1,2019,15,chevroletcorvettezr1
+296,mini,cooper convertible,2019,30,minicooperconvertible
+297,mini,cooper convertible,2019,31,minicooperconvertible
+298,mini,cooper s convertible,2019,28,minicoopersconvertible
+299,mini,cooper s convertible,2019,26,minicoopersconvertible
+300,toyota,corolla,2020,34,toyotacorolla
+301,toyota,corolla hybrid,2020,52,toyotacorollahybrid
+302,toyota,corolla,2020,32,toyotacorolla
+303,toyota,corolla xse,2020,34,toyotacorollaxse
+304,toyota,corolla,2020,33,toyotacorolla
+306,toyota,corolla xle,2020,32,toyotacorollaxle
+307,kia,soul,2020,30,kiasoul
+308,kia,soul eco dynamics,2020,31,kiasoulecodynamics
+309,kia,soul,2020,27,kiasoul
+310,kia,soul,2020,29,kiasoul
+311,kia,sportage fwd,2020,26,kiasportagefwd
+312,kia,sportage fwd,2020,23,kiasportagefwd
+313,kia,telluride fwd,2020,23,kiatelluridefwd
+314,kia,sportage awd,2020,23,kiasportageawd
+315,kia,sportage awd,2020,21,kiasportageawd
+316,kia,telluride awd,2020,21,kiatellurideawd
+317,mercedes-benz,gle350 4matic,2020,22,mercedesbenzgle3504matic
+318,mercedes-benz,gle450 4matic,2020,21,mercedesbenzgle4504matic
+319,jaguar,f-type coupe,2020,26,jaguarftypecoupe
+320,jaguar,f-type convertible,2020,26,jaguarftypeconvertible
+321,jaguar,xe,2020,28,jaguarxe
+322,jaguar,xe 30t,2020,27,jaguarxe30t
+323,jaguar,xe awd,2020,28,jaguarxeawd
+324,jaguar,xe awd 30t,2020,25,jaguarxeawd30t
+325,jaguar,xf,2020,28,jaguarxf
+326,jaguar,xf 30t,2020,26,jaguarxf30t
+327,jaguar,xf awd,2020,27,jaguarxfawd
+328,jaguar,xf awd 30t,2020,25,jaguarxfawd30t
+329,jaguar,xf sportbrake awd,2020,24,jaguarxfsportbrakeawd
+330,jaguar,e-pace,2020,24,jaguarepace
+331,jaguar,e-pace p300,2020,23,jaguarepacep300
+332,jaguar,f-pace,2020,24,jaguarfpace
+333,jaguar,f-pace 30t,2020,24,jaguarfpace30t
+334,land rover,range rover velar,2020,23,landroverrangerovervelar
+335,land rover,range rover velar p300,2020,22,landroverrangerovervelarp300
+336,jaguar,f-type coupe,2020,23,jaguarftypecoupe
+337,jaguar,f-type convertible,2020,23,jaguarftypeconvertible
+338,jaguar,f-type s coupe,2020,22,jaguarftypescoupe
+339,jaguar,f-type s convertible,2020,22,jaguarftypesconvertible
+340,jaguar,f-type s awd coupe,2020,21,jaguarftypesawdcoupe
+341,jaguar,f-type s awd convertible,2020,21,jaguarftypesawdconvertible
+342,jaguar,xf awd,2020,23,jaguarxfawd
+343,jaguar,xf sportbrake awd,2020,21,jaguarxfsportbrakeawd
+344,jaguar,f-pace,2020,20,jaguarfpace
+345,jaguar,f-pace,2020,18,jaguarfpace
+346,land rover,evoque,2020,23,landroverevoque
+347,hyundai,palisade awd,2020,21,hyundaipalisadeawd
+348,bmw,230i coupe,2020,27,bmw230icoupe
+349,hyundai,elantra,2020,34,hyundaielantra
+350,kia,seltos fwd,2021,31,kiaseltosfwd
+351,kia,seltos awd,2021,27,kiaseltosawd
+352,kia,seltos awd,2021,29,kiaseltosawd
+353,jaguar,f-type s coupe,2021,22,jaguarftypescoupe
+354,jaguar,f-type s convertible,2021,22,jaguarftypesconvertible
+355,jaguar,f-type s awd coupe,2021,21,jaguarftypesawdcoupe
+356,jaguar,f-type s awd convertible,2021,21,jaguarftypesawdconvertible
+357,jaguar,f-type r awd coupe,2021,18,jaguarftyperawdcoupe
+358,jaguar,f-type r awd convertible,2021,18,jaguarftyperawdconvertible
+359,volkswagen,atlas,2021,19,volkswagenatlas
+360,volkswagen,atlas 4motion,2021,18,volkswagenatlas4motion
+361,genesis,g70 awd,2021,23,genesisg70awd
+362,genesis,g70 rwd,2021,25,genesisg70rwd
+363,genesis,g70 rwd,2021,22,genesisg70rwd
+364,kia,soul,2021,30,kiasoul
+365,kia,soul eco dynamics,2021,31,kiasoulecodynamics
+366,kia,soul,2021,27,kiasoul
+367,kia,soul,2021,29,kiasoul
+368,volkswagen,atlas,2021,22,volkswagenatlas
+369,chevrolet,trailblazer awd,2021,28,chevrolettrailblazerawd
+370,genesis,g70 awd,2021,20,genesisg70awd
+371,genesis,g70 rwd,2021,20,genesisg70rwd
+372,buick,encore gx fwd,2021,29,buickencoregxfwd
+373,chevrolet,trailblazer fwd,2021,31,chevrolettrailblazerfwd
+374,chevrolet,trailblazer fwd,2021,29,chevrolettrailblazerfwd
+375,mini,cooper convertible,2021,31,minicooperconvertible
+376,mini,cooper s convertible,2021,29,minicoopersconvertible
+377,mini,cooper s convertible,2021,26,minicoopersconvertible
+378,mini,john cooper works convertible,2021,28,minijohncooperworksconvertible
+379,mini,cooper hardtop 2 door,2021,31,minicooperhardtop2door
+380,mini,cooper hardtop 4 door,2021,31,minicooperhardtop4door
+381,mini,cooper s hardtop 2 door,2021,27,minicoopershardtop2door
+382,mini,cooper s hardtop 4 door,2021,27,minicoopershardtop4door
+383,mini,john cooper works hardtop,2021,29,minijohncooperworkshardtop
+384,mini,john cooper works hardtop,2021,27,minijohncooperworkshardtop
+385,mini,john cooper works gp,2021,26,minijohncooperworksgp
+386,honda,insight touring,2021,48,hondainsighttouring
+387,hyundai,veloster,2021,30,hyundaiveloster
+388,hyundai,veloster,2021,28,hyundaiveloster
+390,hyundai,veloster,2021,29,hyundaiveloster
+391,honda,insight,2021,52,hondainsight
+392,bmw,750i xdrive,2021,19,bmw750ixdrive
+393,bmw,alpina b7,2021,19,bmwalpinab7
+394,chevrolet,colorado 2wd,2021,22,chevroletcolorado2wd
+395,chevrolet,colorado 2wd,2021,21,chevroletcolorado2wd
+396,gmc,canyon 2wd,2021,22,gmccanyon2wd
+397,gmc,canyon 2wd,2021,21,gmccanyon2wd
+398,chevrolet,colorado 4wd,2021,21,chevroletcolorado4wd
+399,chevrolet,colorado 4wd,2021,19,chevroletcolorado4wd
+400,honda,odyssey,2022,22,hondaodyssey
+401,kia,stinger awd,2022,24,kiastingerawd
+402,kia,stinger rwd,2022,25,kiastingerrwd
+403,kia,stinger awd,2022,20,kiastingerawd
+404,kia,stinger rwd,2022,20,kiastingerrwd
+405,kia,carnival,2022,22,kiacarnival
+406,acura,mdx fwd,2022,22,acuramdxfwd
+407,hyundai,tucson fwd,2022,29,hyundaitucsonfwd
+408,mitsubishi,eclipse cross 2wd,2022,26,mitsubishieclipsecross2wd
+409,mitsubishi,eclipse cross es 2wd,2022,27,mitsubishieclipsecrosses2wd
+410,acura,mdx awd,2022,21,acuramdxawd
+411,mitsubishi,eclipse cross 4wd,2022,25,mitsubishieclipsecross4wd
+412,mitsubishi,eclipse cross es 4wd,2022,26,mitsubishieclipsecrosses4wd
+413,genesis,g70 rwd,2022,21,genesisg70rwd
+414,kia,sportage fwd,2022,23,kiasportagefwd
+415,kia,sportage fwd,2022,26,kiasportagefwd
+416,mitsubishi,outlander 2wd,2022,27,mitsubishioutlander2wd
+417,genesis,gv70 awd,2022,21,genesisgv70awd
+418,hyundai,tucson awd,2022,26,hyundaitucsonawd
+419,kia,sportage awd,2022,21,kiasportageawd
+420,kia,sportage awd,2022,23,kiasportageawd
+421,mitsubishi,outlander 4wd,2022,26,mitsubishioutlander4wd
+422,hyundai,kona fwd,2022,32,hyundaikonafwd
+424,hyundai,kona awd,2022,29,hyundaikonaawd
+425,hyundai,kona awd,2022,30,hyundaikonaawd
+426,mini,cooper convertible,2022,32,minicooperconvertible
+427,mini,cooper convertible,2022,31,minicooperconvertible
+428,mini,cooper s convertible,2022,26,minicoopersconvertible
+429,bmw,m8 competition coupe,2022,17,bmwm8competitioncoupe
+430,bmw,m8 competition convertible,2022,17,bmwm8competitionconvertible
+431,mini,cooper hardtop 2 door,2022,32,minicooperhardtop2door
+432,mini,cooper hardtop 2 door,2022,31,minicooperhardtop2door
+433,mini,cooper hardtop 4 door,2022,32,minicooperhardtop4door
+434,mini,cooper hardtop 4 door,2022,31,minicooperhardtop4door
+435,mini,cooper s hardtop 2 door,2022,27,minicoopershardtop2door
+436,mini,cooper s hardtop 4 door,2022,27,minicoopershardtop4door
+437,mini,john cooper works hardtop 2 door,2022,25,minijohncooperworkshardtop2door
+438,genesis,g70 awd,2022,20,genesisg70awd
+439,bmw,x2 xdrive28i,2022,27,bmwx2xdrive28i
+440,bmw,x2 m35i,2022,26,bmwx2m35i
+441,bmw,m5 cs sedan,2022,17,bmwm5cssedan
+442,bmw,m8 competition gran coupe,2022,17,bmwm8competitiongrancoupe
+443,mini,cooper countryman,2022,29,minicoopercountryman
+444,mini,cooper countryman all4,2022,26,minicoopercountrymanall4
+445,mini,cooper s clubman,2022,26,minicoopersclubman
+446,hyundai,tucson hybrid,2022,37,hyundaitucsonhybrid
+447,hyundai,tucson hybrid blue,2022,38,hyundaitucsonhybridblue
+448,bmw,m850i xdrive coupe,2022,20,bmwm850ixdrivecoupe
+449,bmw,m850i xdrive convertible,2022,19,bmwm850ixdriveconvertible
+450,land rover,defender 90,2023,19,landroverdefender90
+451,kia,sportage fwd,2023,28,kiasportagefwd
+452,kia,sportage awd,2023,25,kiasportageawd
+453,land rover,discovery,2023,21,landroverdiscovery
+454,land rover,discovery mhev,2023,22,landroverdiscoverymhev
+455,land rover,defender 110,2023,18,landroverdefender110
+456,land rover,defender 110 mhev,2023,20,landroverdefender110mhev
+457,land rover,defender 90 mhev,2023,20,landroverdefender90mhev
+458,land rover,defender 90,2023,16,landroverdefender90
+459,land rover,defender 110,2023,16,landroverdefender110
+460,land rover,range rover evoque,2023,22,landroverrangeroverevoque
+461,land rover,discovery sport,2023,20,landroverdiscoverysport
+462,jaguar,f-type r awd coupe,2023,18,jaguarftyperawdcoupe
+463,jaguar,f-type r awd convertible,2023,18,jaguarftyperawdconvertible
+464,jaguar,f-type p450 rwd coupe,2023,19,jaguarftypep450rwdcoupe
+465,jaguar,f-type p450 rwd convertible,2023,19,jaguarftypep450rwdconvertible
+466,jaguar,f-type p450 awd r-dynamic coupe,2023,18,jaguarftypep450awdrdynamiccoupe
+467,jaguar,f-type p450 awd r-dynamic convertible,2023,18,jaguarftypep450awdrdynamicconvertible
+468,genesis,g70 awd,2023,20,genesisg70awd
+469,genesis,g70 rwd,2023,21,genesisg70rwd
+470,genesis,g70 rwd,2023,25,genesisg70rwd
+471,land rover,range rover evoque mhev,2023,23,landroverrangeroverevoquemhev
+472,genesis,g70 awd,2023,23,genesisg70awd
+473,honda,odyssey,2023,22,hondaodyssey
+474,genesis,gv70 awd,2023,22,genesisgv70awd
+475,genesis,gv70 awd,2023,24,genesisgv70awd
+476,genesis,gv70 awd,2023,21,genesisgv70awd
+477,kia,sportage hybrid awd,2023,38,kiasportagehybridawd
+478,kia,sportage hybrid fwd,2023,43,kiasportagehybridfwd
+479,genesis,gv80 awd,2023,22,genesisgv80awd
+480,genesis,gv80 awd,2023,20,genesisgv80awd
+481,mini,cooper convertible,2023,32,minicooperconvertible
+482,mini,cooper convertible,2023,31,minicooperconvertible
+483,bmw,m850i xdrive coupe,2023,19,bmwm850ixdrivecoupe
+484,bmw,m850i xdrive convertible,2023,19,bmwm850ixdriveconvertible
+485,bmw,m8 competition coupe,2023,17,bmwm8competitioncoupe
+486,bmw,m8 competition convertible,2023,17,bmwm8competitionconvertible
+487,mini,cooper hardtop 2 door,2023,32,minicooperhardtop2door
+488,mini,cooper hardtop 2 door,2023,31,minicooperhardtop2door
+489,mini,cooper hardtop 4 door,2023,32,minicooperhardtop4door
+490,mini,cooper hardtop 4 door,2023,31,minicooperhardtop4door
+491,bmw,x2 m35i,2023,27,bmwx2m35i
+492,bmw,m850i xdrive gran coupe,2023,19,bmwm850ixdrivegrancoupe
+493,bmw,alpina b8 gran coupe,2023,19,bmwalpinab8grancoupe
+494,bmw,m8 competition gran coupe,2023,17,bmwm8competitiongrancoupe
+495,kia,stinger awd,2023,24,kiastingerawd
+496,kia,stinger rwd,2023,25,kiastingerrwd
+497,kia,stinger awd,2023,20,kiastingerawd
+498,kia,stinger rwd,2023,20,kiastingerrwd
+499,mini,cooper countryman,2023,28,minicoopercountryman
+500,jaguar,f-type r awd coupe,2024,18,jaguarftyperawdcoupe
+501,jaguar,f-type r awd convertible,2024,18,jaguarftyperawdconvertible
+502,jaguar,f-type p450 rwd coupe,2024,19,jaguarftypep450rwdcoupe
+503,jaguar,f-type p450 rwd convertible,2024,19,jaguarftypep450rwdconvertible
+504,jaguar,f-type p450 awd r-dynamic coupe,2024,18,jaguarftypep450awdrdynamiccoupe
+505,jaguar,f-type p450 awd r-dynamic convertible,2024,18,jaguarftypep450awdrdynamicconvertible
+506,chevrolet,trax,2024,30,chevrolettrax
+507,jaguar,e-pace,2024,23,jaguarepace
+508,land rover,range rover evoque,2024,22,landroverrangeroverevoque
+509,land rover,discovery sport,2024,20,landroverdiscoverysport
+510,kia,seltos fwd,2024,31,kiaseltosfwd
+511,kia,seltos awd,2024,26,kiaseltosawd
+512,kia,seltos awd,2024,29,kiaseltosawd
+513,mini,cooper convertible,2024,32,minicooperconvertible
+514,mini,cooper convertible,2024,31,minicooperconvertible
+515,mini,cooper s convertible,2024,30,minicoopersconvertible
+516,mini,cooper s convertible,2024,27,minicoopersconvertible
+517,mini,john cooper works convertible,2024,28,minijohncooperworksconvertible
+518,bmw,430i coupe,2024,28,bmw430icoupe
+519,bmw,430i xdrive coupe,2024,27,bmw430ixdrivecoupe
+520,bmw,430i convertible,2024,28,bmw430iconvertible
+521,bmw,430i xdrive convertible,2024,27,bmw430ixdriveconvertible
+522,bmw,m4 coupe,2024,19,bmwm4coupe
+523,bmw,m4 competition coupe,2024,19,bmwm4competitioncoupe
+524,bmw,m4 competition m xdrive coupe,2024,18,bmwm4competitionmxdrivecoupe
+525,bmw,m4 competition m xdrive convertible,2024,18,bmwm4competitionmxdriveconvertible
+526,bmw,840i coupe,2024,24,bmw840icoupe
+527,bmw,840i xdrive coupe,2024,24,bmw840ixdrivecoupe
+528,bmw,840i convertible,2024,24,bmw840iconvertible
+529,bmw,840i xdrive convertible,2024,24,bmw840ixdriveconvertible
+530,bmw,m850i xdrive coupe,2024,19,bmwm850ixdrivecoupe
+531,bmw,m850i xdrive convertible,2024,19,bmwm850ixdriveconvertible
+532,bmw,m8 competition coupe,2024,17,bmwm8competitioncoupe
+533,bmw,m8 competition convertible,2024,17,bmwm8competitionconvertible
+534,mini,cooper hardtop 2 door,2024,32,minicooperhardtop2door
+535,mini,cooper hardtop 2 door,2024,31,minicooperhardtop2door
+536,mini,cooper hardtop 4 door,2024,32,minicooperhardtop4door
+537,mini,cooper hardtop 4 door,2024,31,minicooperhardtop4door
+538,mini,cooper s hardtop 2 door,2024,31,minicoopershardtop2door
+539,mini,cooper s hardtop 2 door,2024,27,minicoopershardtop2door
+540,mini,cooper s hardtop 4 door,2024,31,minicoopershardtop4door
+541,mini,cooper s hardtop 4 door,2024,27,minicoopershardtop4door
+542,mini,john cooper works hardtop 2 door,2024,29,minijohncooperworkshardtop2door
+543,mini,john cooper works hardtop 2 door,2024,26,minijohncooperworkshardtop2door
+544,bmw,430i gran coupe,2024,28,bmw430igrancoupe
+545,bmw,430i xdrive gran coupe,2024,27,bmw430ixdrivegrancoupe
+546,bmw,840i gran coupe,2024,24,bmw840igrancoupe
+547,bmw,840i xdrive gran coupe,2024,24,bmw840ixdrivegrancoupe
+548,bmw,m850i xdrive gran coupe,2024,19,bmwm850ixdrivegrancoupe
+549,bmw,alpina b8 gran coupe,2024,19,bmwalpinab8grancoupe
